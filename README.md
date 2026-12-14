@@ -2,8 +2,8 @@
 
 [![make.fun](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496)
 
-![rank](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496/addanz7/makefun-alarm-clock-dec14b-src/rank.svg)
-![reward](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496/addanz7/makefun-alarm-clock-dec14b-src/reward.svg)
+![rank](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496/addanz7/makefun-alarm-clock-dec14-src/rank.svg)
+![reward](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496/addanz7/makefun-alarm-clock-dec14-src/reward.svg)
 
 A one-line excuse from an alarm clock, submitted to the make.fun bounty "The Funniest One-Line Excuse Your Alarm Clock Gave for Not Waking You".
 
